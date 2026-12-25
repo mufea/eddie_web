@@ -425,6 +425,10 @@ h1 em {
   padding: 0;
 }
 
+.studio-card[hidden] {
+  display: none;
+}
+
 .card h3,
 .studio-card h3,
 .price-card h3 {
