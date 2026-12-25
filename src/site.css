@@ -141,12 +141,6 @@ input {
   background: rgba(255, 255, 255, 0.05);
 }
 
-.nav-cta {
-  background: var(--gold) !important;
-  color: var(--navy) !important;
-  font-weight: 700;
-}
-
 .menu-btn {
   display: none;
   border: 1px solid var(--line);
