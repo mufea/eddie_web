@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Studios — Prof Eddie</title>
+    <meta name="description" content="Every Prof Eddie studio: chat, code, image, video, music, voice, documents, research, and graphics." />
+    <link rel="icon" href="/favicon.png" />
+    <meta property="og:title" content="Prof Eddie" />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/src/site.css" />
+  </head>
+  <body data-page="studios">
+    <header class="site-header">
+      <div class="wrap nav">
+        <a class="brand" href="/">
+          <img src="/brand/icon.png" alt="Prof Eddie" />
+          <div class="brand-name"><span>Prof</span> Eddie</div>
+        </a>
+        <button class="menu-btn" type="button" aria-expanded="false">Menu</button>
+        <nav class="nav-links">
+          <a href="/" data-page="home">Home</a>
+          <a href="/studios.html" data-page="studios">Studios</a>
+          <a href="/gallery.html" data-page="gallery">Gallery</a>
+          <a href="/models.html" data-page="models">Models</a>
+          <a href="/pricing.html" data-page="pricing">Pricing</a>
+          <a class="nav-cta" href="https://github.com/mufea/eddie_tools_ai">Source</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="wrap">
+          <div class="kicker">Catalog</div>
+          <h1>Studios from the app sidebar.</h1>
+          <p class="lede">Filter by the same groups the Android app uses: conversation, visual, media, writing, and research. Search by name or capability.</p>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 28px">
+        <div class="wrap">
+          <div class="filters">
+            <button class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" data-filter="conversation" aria-pressed="false">Conversation</button>
+            <button class="filter-btn" data-filter="visual" aria-pressed="false">Visual</button>
+            <button class="filter-btn" data-filter="media" aria-pressed="false">Media</button>
+            <button class="filter-btn" data-filter="writing" aria-pressed="false">Writing</button>
+            <button class="filter-btn" data-filter="research" aria-pressed="false">Research</button>
+            <input class="search" data-search type="search" placeholder="Search studios" />
+          </div>
+          <p class="empty-state" data-empty>No studios match that filter and search. Try All, or clear the search.</p>
+
+          <div class="studio-grid">
+            <article class="studio-card" data-category="conversation">
+              <div class="tag">Conversation</div>
+              <h3>AI Chat & Assistant</h3>
+              <p>Ask Prof Eddie anything. Attach up to four photos, files, camera shots, or gallery images. Use Web, Speak, and Agentic modes, follow-up chips, pin, bookmark, and export a conversation.</p>
+            </article>
+            <article class="studio-card" data-category="conversation">
+              <div class="tag">Conversation</div>
+              <h3>AI Chatbot Builder</h3>
+              <p>Design custom bots with system instructions, then talk to them through the same chat surface. Configurations sync with the account.</p>
+            </article>
+            <article class="studio-card" data-category="visual">
+              <div class="tag">Visual</div>
+              <h3>AI Image Studio</h3>
+              <p>High-fidelity generation across Fal AI, OpenAI, and Stability. Choose style, ratio, and engine, then keep a paginated artwork collection with edit, share, and download.</p>
+            </article>
+            <article class="studio-card" data-category="visual">
+              <div class="tag">Visual</div>
+              <h3>AI Graphics Editor</h3>
+              <p>On-device photo editor: crop, rotate, resize, adjust, filters, watermark, frame, undo/redo, and lossless export. Send results to Image Studio or Vision.</p>
+            </article>
+            <article class="studio-card" data-category="visual">
+              <div class="tag">Visual</div>
+              <h3>AI Graphics Pro Studio</h3>
+              <p>Background remove, 2x/4x upscale, object removal, generative expand, photo restoration, subject masks, privacy blur, smart crop, and one-tap enhancement.</p>
+            </article>
+            <article class="studio-card" data-category="visual">
+              <div class="tag">Visual</div>
+              <h3>AI Vision Scanner</h3>
+              <p>Analyze photos, compare images, and send edited graphics into vision. Useful for describing scenes, reading details, and following up in chat.</p>
+            </article>
+            <article class="studio-card" data-category="media">
+              <div class="tag">Media</div>
+              <h3>AI Video Studio</h3>
+              <p>Text-to-video, image-to-video, and reference-to-video across Veo, Kling, Luma, MiniMax, PixVerse, LTX, HeyGen, and Alibaba Wan. Collections keep prompt, style, ratio, and resolution.</p>
+            </article>
+            <article class="studio-card" data-category="media">
+              <div class="tag">Media</div>
+              <h3>AI Video Editor Studio</h3>
+              <p>Prompt video edit, restyle, object swap, 2x/4x upscale, background removal, AI reframe, and extend. Output from 480p through 4K, with optional original audio.</p>
+            </article>
+            <article class="studio-card" data-category="media">
+              <div class="tag">Media</div>
+              <h3>AI Music Studio</h3>
+              <p>Studio-quality composition with ElevenLabs music models: chunked plans, duration, style, and context adherence from low to high.</p>
+            </article>
+            <article class="studio-card" data-category="media">
+              <div class="tag">Media</div>
+              <h3>AI Voiceover Studio</h3>
+              <p>Turn text into expressive speech with ElevenLabs voices, language, pace, multi-speaker blocks, and advanced controls including v4 Turbo real-time models.</p>
+            </article>
+            <article class="studio-card" data-category="media">
+              <div class="tag">Media</div>
+              <h3>AI Speech-to-Text Studio</h3>
+              <p>Transcribe recordings with ElevenLabs STT, language detection, and a dedicated studio history separate from live chat dictation.</p>
+            </article>
+            <article class="studio-card" data-category="media">
+              <div class="tag">Media</div>
+              <h3>Live Voice AI</h3>
+              <p>Low-latency voice-to-voice dialogue. Choose a voice provider and model, speak, and keep a transcript of the session.</p>
+            </article>
+            <article class="studio-card" data-category="writing">
+              <div class="tag">Writing</div>
+              <h3>AI Copywriter Pro</h3>
+              <p>Template library for blog titles, summaries, full articles, and more. Fill a few fields, pick a tone, and generate structured copy.</p>
+            </article>
+            <article class="studio-card" data-category="writing">
+              <div class="tag">Writing</div>
+              <h3>Viral Social Content</h3>
+              <p>Social Media Studio for platform-ready posts, captions, and campaign drafts, with the same share and save flow as the rest of the suite.</p>
+            </article>
+            <article class="studio-card" data-category="research">
+              <div class="tag">Research</div>
+              <h3>Deep Web Research</h3>
+              <p>Search the live web, read page content, and assemble a researched answer. Chat can also trigger autonomous browsing for news, weather, and markets.</p>
+            </article>
+            <article class="studio-card" data-category="research">
+              <div class="tag">Research</div>
+              <h3>AI PDF & Doc Genius</h3>
+              <p>Extract text from PDFs and documents with on-device PDFBox, then summarize, question, and keep the source attached to the session.</p>
+            </article>
+            <article class="studio-card" data-category="research">
+              <div class="tag">Research</div>
+              <h3>Math & Science Pro</h3>
+              <p>Socratic solver for math and science. Photograph a problem or type it, then walk through the reasoning step by step.</p>
+            </article>
+            <article class="studio-card" data-category="research">
+              <div class="tag">Research</div>
+              <h3>AI Code Studio</h3>
+              <p>Debug, explain, and generate code. Attach files, copy snippets, and keep a dedicated studio beside the main chat.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="kicker">Graphics Pro tools</div>
+              <h2>Twelve AI photo operations.</h2>
+            </div>
+          </div>
+          <div class="grid-3">
+            <article class="card"><h3>Background Remove</h3><p>Clean transparent PNG with optional edge refinement and hair/fur alpha matting.</p></article>
+            <article class="card"><h3>Smart Upscale</h3><p>2x or 4x super-resolution for print, crop, and archive work.</p></article>
+            <article class="card"><h3>Object Removal</h3><p>Brush-mask inpaint that reconstructs the background behind unwanted objects.</p></article>
+            <article class="card"><h3>Background Replacement</h3><p>Swap the scene with an AI prompt, a solid color, or a studio blur.</p></article>
+            <article class="card"><h3>Generative Expand</h3><p>Outpaint top, bottom, left, or right to uncrop a frame. Marked as a Pro tool.</p></article>
+            <article class="card"><h3>Photo Restoration</h3><p>Repair scratches, grain, blur, and faded tones on older photographs.</p></article>
+            <article class="card"><h3>Subject Selection</h3><p>One-tap isolation of the primary subject into a reusable cutout and mask.</p></article>
+            <article class="card"><h3>Privacy Blur</h3><p>Detect faces and license plates, then apply smooth blur or mosaic pixelation.</p></article>
+            <article class="card"><h3>Smart Crop</h3><p>Subject-aware framing for 1:1, 4:5, 16:9, and 9:16.</p></article>
+            <article class="card"><h3>Selective Adjust</h3><p>Brightness, contrast, saturation, and warmth inside a brush or subject mask.</p></article>
+            <article class="card"><h3>Background Blur</h3><p>Portrait bokeh that keeps the foreground sharp.</p></article>
+            <article class="card"><h3>Photo Enhancement</h3><p>One-tap denoise, sharpen, exposure, and color balance at three intensities.</p></article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <div class="brand-name"><span>Prof</span> Eddie</div>
+          <p>Studio names and descriptions follow the English strings and sidebar groups in the Android source.</p>
+        </div>
+        <div>
+          <a href="/">Home</a>
+          <a href="/gallery.html">Gallery</a>
+          <a href="/models.html">Models</a>
+          <a href="/pricing.html">Pricing</a>
+        </div>
+        <div>
+          <a href="https://github.com/mufea/eddie_tools_ai">GitHub source</a>
+          <a href="https://proxy.profeddie.com/privacy">Privacy policy</a>
+          <a href="https://proxy.profeddie.com/delete-account">Delete account</a>
+          <a href="mailto:support@profeddie.com">support@profeddie.com</a>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="/src/site.js"></script>
+  </body>
+</html>
