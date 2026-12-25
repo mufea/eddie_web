@@ -54,26 +54,3 @@ navLinks?.querySelectorAll("a").forEach((link) => {
     menuBtn?.setAttribute("aria-expanded", "false");
   });
 });
-
-const lightbox = document.querySelector(".lightbox");
-const lightboxImage = lightbox?.querySelector("img");
-document.querySelectorAll("[data-shot]").forEach((shot) => {
-  shot.addEventListener("click", () => {
-    if (!lightbox || !lightboxImage) return;
-    lightboxImage.src = shot.dataset.shot;
-    lightboxImage.alt = shot.dataset.alt || "";
-    lightbox.classList.add("open");
-  });
-});
-
-lightbox?.querySelector("button")?.addEventListener("click", () => {
-  lightbox.classList.remove("open");
-});
-
-lightbox?.addEventListener("click", (event) => {
-  if (event.target === lightbox) lightbox.classList.remove("open");
-});
-
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape") lightbox?.classList.remove("open");
-});
