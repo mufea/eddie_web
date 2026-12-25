@@ -358,6 +358,59 @@ h1 em {
   padding: 18px 20px 22px;
 }
 
+.studio-card-wide {
+  grid-column: 1 / -1;
+}
+
+.studio-shot-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding: 22px 22px 8px;
+  background:
+    radial-gradient(420px 220px at 50% 0%, rgba(212, 179, 106, 0.12), transparent 70%),
+    #0a1220;
+}
+
+.studio-shot-row .studio-shot {
+  padding: 0;
+  background: transparent;
+}
+
+.studio-shot-row .studio-shot img {
+  width: min(100%, 280px);
+}
+
+.studio-shot span,
+.billing-shots figcaption {
+  display: block;
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 0.86rem;
+  text-align: center;
+}
+
+.billing-shots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 320px));
+  justify-content: center;
+  gap: 28px;
+}
+
+.billing-shots figure {
+  margin: 0;
+}
+
+.billing-shots .studio-shot {
+  padding: 18px 18px 8px;
+  border-radius: 28px;
+  border: 1px solid var(--line);
+}
+
+.billing-shots .studio-shot img {
+  width: 100%;
+}
+
 .card,
 .studio-card,
 .price-card,
@@ -700,6 +753,19 @@ code {
   .menu-btn {
     display: inline-flex;
   }
+
+  .studio-shot-row {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 12px;
+    padding-bottom: 16px;
+  }
+
+  .studio-shot-row .studio-shot {
+    flex: 0 0 min(72vw, 280px);
+    scroll-snap-align: center;
+  }
 }
 
 @media (max-width: 640px) {
@@ -724,5 +790,9 @@ code {
 
   .studio-shot img {
     width: min(100%, 320px);
+  }
+
+  .billing-shots {
+    grid-template-columns: 1fr;
   }
 }
