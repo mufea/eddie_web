@@ -7,7 +7,6 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, "index.html"),
         studios: resolve(__dirname, "studios.html"),
-        gallery: resolve(__dirname, "gallery.html"),
         models: resolve(__dirname, "models.html"),
         pricing: resolve(__dirname, "pricing.html"),
       },
